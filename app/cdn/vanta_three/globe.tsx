@@ -22,7 +22,7 @@ function isDarkDocument(root: HTMLElement): boolean {
 function getThemeOptions(isDark: boolean) {
   return isDark
     ? {
-        color: 0xffffff,          // White lines in dark mode
+        color: 0x4f4d4d,          // White lines in dark mode
         color2: 0x744400,         // Bright zinc secondary lines
         backgroundColor: 0x000000, // Pure black background
       }
