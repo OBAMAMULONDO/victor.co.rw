@@ -105,12 +105,12 @@ const jsonLd = {
     "Node.js",
     "Tailwind CSS",
     "Network Systems Engineering",
-    "Database Management"
+    "Database Management",
   ],
   knowsLanguage: ["en", "rw"],
   alumniOf: {
     "@type": "EducationalOrganization",
-    name: "College Appec Remera-Rukoma"
+    name: "College Appec Remera-Rukoma",
   },
   address: {
     "@type": "PostalAddress",
@@ -135,6 +135,14 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <script
+          src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"
+          defer
+        ></script>
+        <script
+          src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"
+          defer
+        ></script>
       </head>
       <body className="min-h-full flex flex-col">
         <ClientLayoutWrapper>{children}</ClientLayoutWrapper>

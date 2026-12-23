@@ -5,6 +5,7 @@ import { UserCheckIcon, ClockIcon, ShieldCheckIcon, PhoneCallIcon, CalendarIcon 
 export default function Home() {
   return (
     <main className="relative min-h-screen w-full flex items-center justify-center bg-white dark:bg-zinc-950 overflow-hidden px-4 sm:px-8 md:px-12 lg:px-16 py-12" id="#home">
+      {/* start of the svg drawing diagram */}
       
       <div className="absolute inset-0 w-full h-full pointer-events-none -z-0 opacity-80 dark:opacity-20 flex items-center justify-center">
         <svg
@@ -37,6 +38,8 @@ export default function Home() {
           </g>
         </svg>
       </div>
+
+      {/* end of the svg drawn diagram */}
 
       <div className="relative z-10 w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         
