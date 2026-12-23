@@ -5,6 +5,9 @@
   --foreground: #171717;
 }
 html{
+  
+  cursor: url('/cursor.png') , auto;
+
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
 }
