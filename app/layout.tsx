@@ -144,7 +144,7 @@ export default function RootLayout({
           defer
         ></script>
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col" lang="en" suppressHydrationWarning>
         <ClientLayoutWrapper>{children}</ClientLayoutWrapper>
       </body>
     </html>
